@@ -9,7 +9,7 @@
   
   一名舞萌吃  <!--A maiamiDX player-->
 
-## Hobby &Favourite Things
+## Hobby & Favourite Things
 
 - Like to drink some Monster (The Black Monster is very perfect)
 - Drink some cola & coffee (Drink some lucky coffee)
