@@ -22,7 +22,7 @@
 
 <p align="center">
   <a herf="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,c,cpp,html,css,js,linux,debian,vscode,vim,neovim,git" />
+    <img src="https://skillicons.dev/icons?i=python,c,html,css,js,linux,debian,vscode,vim,git" />
   </a>
 </p>
 
