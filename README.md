@@ -1,6 +1,6 @@
 <div align="center">
   <img src="images/logo.png" width="300px" height="300px">
-  <h1> こんにちは、こちらは Yu Sunです </h1>
+  <h1> Hello 这里是Yu Sun </h1>
 </div>
 
   U can call me Omia Yu & Yu Sun
